@@ -1,11 +1,10 @@
 # DTC Operations Control Tower
 
-An internal tool I designed and built with vibe coding to help a DTC operations
-team track order fulfilment and manage the setup behind it. It covers delivery
-rate, on-time shipping, location performance, local fulfilment and
-personalisation. A daily monitor highlights ageing orders and cases needing
-action. The team can also manage fulfilment priorities, location calendars,
-events and KPI targets in the same place.
+Our order performance report used to be a weekly Excel pivot, built by hand. I took the initiative to automate it step by step: first with Power Query, then as a control tower refreshed daily from scheduled CSV reports, and now fed directly from our data warehouse.
+
+I own the tower's architecture end to end, from KPI definitions and business rules to the design and the build, using AI coding tools. The order data it needed wasn't in the warehouse, so I worked with our data engineers to bring it in. Teams across our global markets now use it to see what shipped late, why, and what needs action today.
+
+This public version uses invented data.
 
 **[▶ Open the live demo](https://linnea-w.github.io/operations_control_tower/#/tower)**
 
